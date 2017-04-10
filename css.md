@@ -16,14 +16,14 @@
 ```css
 a {color:red}
 ```
-- 上面这条 rule 意味着所有标签是 a 的元素全都涂成红色。
+上面这条 rule 意味着所有标签是 a 的元素全都涂成红色。
 
 - 选择具有 href 属性的元素
+
 **\*** represent every.
 ```css
 *[href] {color: red}
 ```
-- 上面这条 rule 意味着所有标签中含有 href 的元素全都涂成红色。
 
 - 选择所有 href 属性值为 "http://www.zhibo8.com" 的元素
 ```css
