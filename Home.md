@@ -8,5 +8,5 @@ Welcome to the data_visualization wiki!
 - d3
 - highcharts/echarts
 - boostrap
-- css/html
+- [css/html](https://github.com/noonecare/data_visualization/wiki/css)
 - javascript
