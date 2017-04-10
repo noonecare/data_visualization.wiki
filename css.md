@@ -20,7 +20,7 @@ a {color:red}
 
 - 选择具有 href 属性的元素
 
-**\*** represent every.
+**\*** 是通配符表示任何
 ```css
 *[href] {color: red}
 ```
@@ -29,7 +29,6 @@ a {color:red}
 ```css
 *[href="http://www.zhibo8.com"] {color: red}
 ```
-- 上面这条 rule 意味着所有属性值为 "http://www.zhibo8.com" 的元素涂成红色。
 
 - 选出所有父元素的标签为 a 的元素。
 ```css
