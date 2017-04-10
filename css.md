@@ -55,7 +55,6 @@ p,a {color: red}
 ```
 标签是 p 或者是 a 的元素都会被涂红。
 
-the above rule equals to
 ```css
 p {color: red}
 a {color: red}
