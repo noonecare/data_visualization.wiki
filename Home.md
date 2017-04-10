@@ -1,7 +1,7 @@
 Welcome to the data_visualization wiki!
 
 
-### python matplotlib
+### [python matplotlib](https://github.com/noonecare/data_visualization/wiki/matplotlib)
 
 ### 前端技术展示数据
 
