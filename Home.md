@@ -9,4 +9,4 @@ Welcome to the data_visualization wiki!
 - [css/html](https://github.com/noonecare/data_visualization/wiki/css)
 - javascript
 - highcharts/echarts
-- boostrap
+- [boostrap](https://www.youtube.com/watch?v=gqOEoUR5RHg&t=1678s)
