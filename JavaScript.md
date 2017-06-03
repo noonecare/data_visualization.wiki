@@ -2,7 +2,7 @@
 
 ## 语法
 
-JavaScript 的语法很简单，在 IDE 的帮助下，很容易写。不过 JavaScript 语言有一下特点：
+JavaScript 的语法很简单，在 IDE 的帮助下，很容易写。不过 JavaScript 语言有以下特点：
 
 - 弱类型
 - dynamic scope
