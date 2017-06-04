@@ -28,4 +28,4 @@ JavaScript 的语法很简单，在 IDE 的帮助下，很容易写。不过 Jav
 
 ## Development
 
-- [Karma/npm](https://www.youtube.com/watch?v=QQSySPpzmPI)。使用 javascript 通常需要使用 html 展示javascript 代码的效果，这样很繁琐。 使用 Karma Framework 可以省去写 html
+- [Karma/npm](https://www.youtube.com/watch?v=QQSySPpzmPI) 做测试。使用 javascript 通常需要使用 html 展示javascript 代码的效果，这样很繁琐。 使用 Karma Framework 可以省去写 html
