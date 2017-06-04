@@ -12,7 +12,7 @@ JavaScript 的语法很简单，在 IDE 的帮助下，很容易写。不过 Jav
 
 ## FrameWork
 
-为了演示前端效果，要做的主要就是动态修改 DOM 文档（还有css）。各个浏览器为响应事件，修改 DOM 文档提供了 API。而 FrameWork 在浏览器 API 的基础上做了一层抽象，使得 FrameWork 的 API 对于所有浏览器都适用（这样你就可以写出适配搜有浏览器的代码）。在这些 framework 中最最重要的就是 jquery。
+为了演示前端效果，要做的主要就是动态修改 DOM 文档（还有css）。各个浏览器为响应事件，修改 DOM 文档提供了 API。而 FrameWork 在浏览器 API 的基础上做了一层抽象，使得 FrameWork 的 API 对于所有浏览器都适用（这样你就可以写出适配搜有浏览器的代码）。在这些 framework 中最最重要的就是 **jquery**。
 
 - 事件（绑定事件函数）
 
