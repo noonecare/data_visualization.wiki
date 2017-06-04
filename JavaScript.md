@@ -5,7 +5,6 @@
 JavaScript 的语法很简单，在 IDE 的帮助下，很容易写。不过 JavaScript 语言有以下特点：
 
 - 弱类型
-- dynamic scope
 - block 不会引入新的 scope
 - 原型继承（prototype inherit）
 - 函数的四种调用方式
